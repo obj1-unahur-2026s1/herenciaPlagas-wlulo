@@ -1,9 +1,11 @@
-import example.pepita
+import elementos.*
+import plagas.*
 
-describe "group of tests for pepita" {
-
-  test "pepita has initial energy" {
-    assert.equals(100, pepita.energy())
+describe"ataque"{
+  const c1 = new Cucarachas(poblacion = 10, peso=8)
+  const h1 = new Hogar(mugre = 10, confort = 21)
+  test"ataque cuca hogar"{
+    c1.atacar(h1)
+    assert.notThat(h1.esBueno())
   }
-
 }
